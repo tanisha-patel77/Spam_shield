@@ -30,6 +30,7 @@ from sklearn.metrics import (accuracy_score, confusion_matrix,
                              precision_score, recall_score, f1_score)
 
 
+
 APP_NAME = "SpamShield"
 AUTHOR = "Tanisha Patel"
 GITHUB_URL = "https://github.com/tanisha-patel77"
